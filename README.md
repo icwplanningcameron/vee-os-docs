@@ -140,7 +140,7 @@ This repository holds the **high-level documentation** for the project, not the 
 
 A more detailed compute + architecture packet is available here:
 
-> **[Add link to your PDF or Markdown packet here]**
+> [Vee Compute Packet PDF](docs/Project_Vee OS.pdf)
 
 ---
 
